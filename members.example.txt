@@ -1,0 +1,4 @@
+# 每行一个成员，可写姓名、邮箱或 姓名 <邮箱>
+张三 <zhangsan@example.com>
+lisi@example.com
+王五
